@@ -1,2 +1,2 @@
 # williamvanetten
-A jekyll-based we site for williamvanetten.com.
+A jekyll-based web site for williamvanetten.com.
